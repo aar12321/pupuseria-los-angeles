@@ -1,0 +1,37 @@
+{
+  "business": "Pupuseria Los Angeles",
+  "vertical": "restaurant",
+  "category": "Salvadoran / pupuseria",
+  "city": "Milwaukee WI",
+  "slug": "pupuseria-los-angeles",
+  "art_direction": "Ocean grill seafood; condensed coastal type",
+  "theme_key": "ocean-grill",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#0B1C2C",
+    "paper": "#F4F7FA",
+    "accent": "#0EA5E9",
+    "secondary": "#F97316"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(414) 520-4131",
+    "address": "5900 W North Ave, Milwaukee WI 53208",
+    "email": "cielitosalvadoreno@gmail.com"
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
